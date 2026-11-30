@@ -13,24 +13,24 @@ All times are local to Sydney (AEDT).
 
 | Time | Session |
 |---|---|
-| 08:30 – 08:45 | Opening remarks |
-| 08:45 – 09:15 | Invited talk: **[Christine Chen](#christine-chen)**<br>*AI for control and operation of modern power grids: opportunities and challenges* |
-| 09:15 – 09:45 | Invited talk: **[Weiwei Yang](#weiwei-yang)**<br>*From GridSFM to Asemic: Foundation Models for Feasible Grid Decisions* |
-| 09:45 – 10:00 | **Oral presentation:** [Learning Adaptive Topology-Aware Line Margins for AC Optimal Power Flow under Forecast Uncertainty and Distribution Shift](https://openreview.net/forum?id=ENjN72fQWM)<br>David Smith, Thomas Morstyn |
-| 10:00 – 10:30 | Break and poster setup |
-| 10:30 – 11:00 | Invited talk: **[Hendrik Hamann](#hendrik-hamann)**<br>*Quo vadis - Grid Foundation Models* |
-| 11:00 – 11:15 | **Oral presentation:** [Benchmarking CPU, GPU, and ML Power-Flow Solvers from 14 to 70,000 Buses](https://openreview.net/forum?id=X1s5liXmdi)<br>Benjamin Donnot, Sami Tazi, Eva Boguslawski, Noureddine Henka |
-| 11:15 – 12:00 | [Poster session](/accepted-papers#poster-presentations), *part 1* |
+| 08:15 – 08:30 | Opening remarks: **Andrea Britto Mattos Lima** |
+| 08:30 – 09:00 | Invited talk: **[Christine Chen](#christine-chen)**<br>*AI for control and operation of modern power grids: opportunities and challenges* |
+| 09:00 – 09:30 | Coffee break and poster setup |
+| 09:30 – 10:00 | Invited talk: **[Weiwei Yang](#weiwei-yang)**<br>*From GridSFM to Asemic: Foundation Models for Feasible Grid Decisions* |
+| 10:00 – 10:30 | Invited talk: **[Nando Ochoa](#nando-ochoa)**<br>*Learning Where No Electrical Model Exists: Voltage Calculations from Real Smart Meter Data* |
+| 10:30 – 10:45 | **Oral presentation:** [Learning Adaptive Topology-Aware Line Margins for AC Optimal Power Flow under Forecast Uncertainty and Distribution Shift](https://openreview.net/forum?id=ENjN72fQWM)<br>David Smith, Thomas Morstyn |
+| 10:45 – 11:30 | [Poster session](/accepted-papers#poster-presentations), *part 1* |
+| 11:30 – 12:00 | Invited talk: **[Hendrik Hamann](#hendrik-hamann)**<br>*Quo vadis - Grid Foundation Models* |
 | 12:00 – 13:00 | Networking lunch sponsored by **[Microsoft Research](#lunch-sponsor-heading)** + invited talk: **[Luis Piloto](#luis-piloto)**<br>*Accelerating Power System Optimization with Machine Learning* |
-| 13:00 – 13:45 | Panel: *What would it take for AI models to enter a power grid control room?*<br>Panelists: **[Arnaud Zinflou](#arnaud-zinflou)**, **[Priya Donti](#priya-donti)**, and **[James McNeill](#james-mcneill)** |
-| 13:45 – 14:00 | **Oral presentation:** [FLARE: Physics-Grounded Evaluation of Language-Model Agents for Feeder Restoration with Degraded Observations](https://openreview.net/forum?id=MlSQ7ZNHOL)<br>BHVSP Subrahmanyam, Neeraj Choudhary |
-| 14:00 – 14:30 | Invited talk: **[Pascal Van Hentenryck](#pascal-van-hentenryck)**<br>*Trustworthy AI for Power Systems Operations* |
+| 13:00 – 13:45 | Panel: *What would it take for AI models to enter a power grid control room?*<br>Panelists: **[Arnaud Zinflou](#arnaud-zinflou)**, **[Priya Donti](#priya-donti)**, and **[James McNeill](#james-mcneill)**<br>Moderated by **Christopher Yeh** |
+| 13:45 – 14:00 | **Oral presentation (remote):** [FLARE: Physics-Grounded Evaluation of Language-Model Agents for Feeder Restoration with Degraded Observations](https://openreview.net/forum?id=MlSQ7ZNHOL)<br>BHVSP Subrahmanyam, Neeraj Choudhary |
+| 14:00 – 14:30 | Invited talk (remote): **[Pascal Van Hentenryck](#pascal-van-hentenryck)**<br>*Trustworthy AI for Power Systems Operations* |
 | 14:30 – 15:00 | Invited talk: **[Minghua Chen](#minghua-chen)**<br>*Learning to Solve Optimal Power Flow and Constrained Optimization: From DeepOPF to Provable Feasibility and Unique Solution Regions* |
 | 15:00 – 15:30 | Coffee break and [poster session](/accepted-papers#poster-presentations), *part 2* |
-| 15:30 – 16:00 | Invited talk: **[Bernardo Costa](#bernardo-costa)**<br>*Can we detect multistage strategies in the Energy market?* |
-| 16:00 – 16:30 | Invited talk: **[Nando Ochoa](#nando-ochoa)**<br>*Learning Where No Electrical Model Exists: Voltage Calculations from Real Smart Meter Data* |
-| 16:30 – 16:45 | **Oral presentation:** [Toward Out-of-Distribution Generalization in Neural AC Power Flow](https://openreview.net/forum?id=vI2EDf8wqw)<br>Ojas Sanghi, Anvita Bhagavathula, Alvaro Carbonero, Priya L Donti |
-| 16:45 – 17:00 | Closing remarks and best-paper announcement |
+| 15:30 – 15:45 | **Oral presentation:** [Benchmarking CPU, GPU, and ML Power-Flow Solvers from 14 to 70,000 Buses](https://openreview.net/forum?id=X1s5liXmdi)<br>Benjamin Donnot, Sami Tazi, Eva Boguslawski, Noureddine Henka |
+| 15:45 – 16:15 | Invited talk: **[Bernardo Costa](#bernardo-costa)**<br>*Can we detect multistage strategies in the Energy market?* |
+| 16:15 – 16:30 | **Oral presentation:** [Toward Out-of-Distribution Generalization in Neural AC Power Flow](https://openreview.net/forum?id=vI2EDf8wqw)<br>Ojas Sanghi, Anvita Bhagavathula, Alvaro Carbonero, Priya L Donti |
+| 16:30 – 16:45 | Closing remarks and best-paper announcement: **Rabab Haider** |
 {: .schedule-table}
 
 <p class="schedule-note"><strong>Durations:</strong> invited talks 25 min + 5 min Q&amp;A &middot; orals 12 min + 3 min Q&amp;A (longer discussions during the poster sessions) &middot; panel 30 min + 15 min Q&amp;A</p>
@@ -77,6 +77,26 @@ All times are local to Sydney (AEDT).
     <details class="person-card__details">
       <summary aria-label="Biography of Weiwei Yang">Biography</summary>
       <p class="person-card__bio">Weiwei is the co-founder of Asemic.ai, where she builds foundation models for engineered systems to power civilization, starting with the electric grid. Previously, as a senior director at Microsoft Research, she led the development and open-source release of GridSFM, a foundation model that generalized across diverse power-grid topologies. That work reflects her broader focus at the intersection of AI, physics, and critical infrastructure: creating models that capture the structure and constraints of real engineering systems. At Asemic, she is turning this vision into practical technology that makes the infrastructure society depends on faster, more adaptive, and more resilient under pressure.</p>
+    </details>
+  </div>
+</div>
+
+<div class="person-card" id="nando-ochoa">
+  <img src="{{ '/assets/people/nando-ochoa.jpg' | relative_url }}" alt="Nando Ochoa" onerror="this.src='{{ '/assets/people/placeholder.svg' | relative_url }}'" />
+  <div class="person-card__body">
+    <h3>Nando Ochoa</h3>
+    <p class="person-card__affiliation">University of Melbourne, Australia</p>
+    <p class="person-card__talk">Learning Where No Electrical Model Exists: Voltage Calculations from Real Smart Meter Data</p>
+    <details class="person-card__details">
+      <summary aria-label="Abstract for Nando Ochoa">Abstract</summary>
+      <div class="person-card__abstract">
+        <p>Most machine learning for power grids assumes an electrical model exists, so training data can be generated by running power flows. While that might hold at transmission and medium voltage levels, it fails in low voltage (LV) networks, the residential infrastructure where rooftop solar, batteries and electric vehicles connect, because distribution companies rarely have accurate electrical models.
+This talk takes a different starting point. Using real smart meter data from Victoria, Australia, it shows that machine learning can capture the physics of three-phase LV networks and calculate voltages for any what-if scenario, with no electrical model and no power flow simulations. This enables fast, accurate assessment of what more of these technologies would do to voltages, without ever building an electrical model.</p>
+      </div>
+    </details>
+    <details class="person-card__details">
+      <summary aria-label="Biography of Nando Ochoa">Biography</summary>
+      <p class="person-card__bio">Luis (Nando) Ochoa is a Professor of Smart Grids and Power Systems at The University of Melbourne. His research focuses on electricity distribution networks, particularly the integration of distributed energy resources and the use of data-driven and AI techniques in low voltage networks, where electrical models are often poor or missing altogether. Working with Australian distribution companies, his team has developed electrical model-free approaches that calculate voltages and operating envelopes directly from real smart meter measurements. He is an IEEE PES Distinguished Lecturer and previously held academic roles at the University of Manchester and the University of Edinburgh.</p>
     </details>
   </div>
 </div>
@@ -176,26 +196,6 @@ All times are local to Sydney (AEDT).
     <details class="person-card__details">
       <summary aria-label="Biography of Bernardo Costa">Biography</summary>
       <p class="person-card__bio">Bernardo Costa is a professor of mathematics at the School of Applied Mathematics, Getulio Vargas Foundation (FGV), Brazil. His current research focuses on convex optimization, though he also worked with complex analysis and stochastic processes. He is particularly interested in multistage stochastic optimization and applications to the energy sector, having collaborated for 10 years with the Brazilian ISO in several research projects including modeling and algorithms for efficient operations planning.</p>
-    </details>
-  </div>
-</div>
-
-<div class="person-card" id="nando-ochoa">
-  <img src="{{ '/assets/people/nando-ochoa.jpg' | relative_url }}" alt="Nando Ochoa" onerror="this.src='{{ '/assets/people/placeholder.svg' | relative_url }}'" />
-  <div class="person-card__body">
-    <h3>Nando Ochoa</h3>
-    <p class="person-card__affiliation">University of Melbourne, Australia</p>
-    <p class="person-card__talk">Learning Where No Electrical Model Exists: Voltage Calculations from Real Smart Meter Data</p>
-    <details class="person-card__details">
-      <summary aria-label="Abstract for Nando Ochoa">Abstract</summary>
-      <div class="person-card__abstract">
-        <p>Most machine learning for power grids assumes an electrical model exists, so training data can be generated by running power flows. While that might hold at transmission and medium voltage levels, it fails in low voltage (LV) networks, the residential infrastructure where rooftop solar, batteries and electric vehicles connect, because distribution companies rarely have accurate electrical models.
-This talk takes a different starting point. Using real smart meter data from Victoria, Australia, it shows that machine learning can capture the physics of three-phase LV networks and calculate voltages for any what-if scenario, with no electrical model and no power flow simulations. This enables fast, accurate assessment of what more of these technologies would do to voltages, without ever building an electrical model.</p>
-      </div>
-    </details>
-    <details class="person-card__details">
-      <summary aria-label="Biography of Nando Ochoa">Biography</summary>
-      <p class="person-card__bio">Luis (Nando) Ochoa is a Professor of Smart Grids and Power Systems at The University of Melbourne. His research focuses on electricity distribution networks, particularly the integration of distributed energy resources and the use of data-driven and AI techniques in low voltage networks, where electrical models are often poor or missing altogether. Working with Australian distribution companies, his team has developed electrical model-free approaches that calculate voltages and operating envelopes directly from real smart meter measurements. He is an IEEE PES Distinguished Lecturer and previously held academic roles at the University of Manchester and the University of Edinburgh.</p>
     </details>
   </div>
 </div>
