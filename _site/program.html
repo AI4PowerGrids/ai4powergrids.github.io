@@ -120,7 +120,7 @@
     </tr>
     <tr>
       <td>14:30 – 15:00</td>
-      <td>Invited talk: <strong><a href="#minghua-chen">Minghua Chen</a></strong><br /><em>Machine Learning for Optimal Power Flow: Beyond Soft Penalties to Hard Constraint Guarantees</em></td>
+      <td>Invited talk: <strong><a href="#minghua-chen">Minghua Chen</a></strong><br /><em>Learning to Solve Optimal Power Flow and Constrained Optimization: From DeepOPF to Provable Feasibility and Unique Solution Regions</em></td>
     </tr>
     <tr>
       <td>15:00 – 15:30</td>
@@ -259,10 +259,16 @@
   <div class="person-card__body">
     <h3>Minghua Chen</h3>
     <p class="person-card__affiliation">The Chinese University of Hong Kong (Shenzhen) and City University of Hong Kong</p>
-    <p class="person-card__talk">Machine Learning for Optimal Power Flow: Beyond Soft Penalties to Hard Constraint Guarantees</p>
+    <p class="person-card__talk">Learning to Solve Optimal Power Flow and Constrained Optimization: From DeepOPF to Provable Feasibility and Unique Solution Regions</p>
+    <details class="person-card__details">
+      <summary aria-label="Abstract for Minghua Chen">Abstract</summary>
+      <div class="person-card__abstract">
+        <p>Optimization under hard physical and operational constraints underpins time-critical domains ranging from autonomous driving to power grid operation. Conventional iterative solvers, however, often struggle to meet real-time requirements. Demonstrated in the DeepOPF framework (2019), end-to-end machine learning offers a faster path: train a neural network (NN) to approximate the input-solution mapping, then pass new inputs through the NN to obtain high-quality solutions orders of magnitude faster. Yet speed alone is not enough for safety-critical deployment. This talk examines recent advances in ML for optimal power flow and constrained optimization across two central challenges: hard constraint satisfaction and mapping well-posedness. To enforce strict feasibility despite NN prediction errors, we present predict-and-reconstruct for equalities (2019) and homeomorphic projection for inequalities (2023, 2024). In particular, homeomorphic projection handles any constraint set homeomorphic to a unit ball, covering all compact convex sets and broad nonconvex classes. First, an invertible neural network (INN) maps the feasible set to a unit ball with minimal distortion. Next, low-complexity bisection ensures strict feasibility. We prove feasibility guarantees, bound optimality loss, and show strong speed-feasibility gains on computationally heavy SDP and nonconvex AC-OPF benchmarks. Finally, we characterize regions of unique AC power flow solutions (2026), address multi-valued regimes (2024), and outline open directions for grid-scale deployment.</p>
+      </div>
+    </details>
     <details class="person-card__details">
       <summary aria-label="Biography of Minghua Chen">Biography</summary>
-      <p class="person-card__bio">Minghua received his B.Eng. and M.S. degrees from Tsinghua University and his Ph.D. in Electrical Engineering and Computer Sciences from UC Berkeley. He is currently a Presidential Chair Professor at the School of Data Science, The Chinese University of Hong Kong, Shenzhen. His research interests include machine learning for optimization, online algorithms, power system operation, intelligent transportation, and distributed optimization. He has received a number of awards and recognition, including the UC Berkeley Eli Jury Award, and best paper awards from IEEE Transactions on Multimedia, ACM Multimedia, ACM e-Energy, and Nature Communications Editors' Highlights. He currently serves as the Award Chair of ACM SIGEnergy, and TPC Area/Track Chair of ACM e-Energy, IEEE INFOCOM, and NeurIPS. He is a Fellow of the IEEE.</p>
+      <p class="person-card__bio">Minghua received his B.Eng. and M.S. degrees in Electronic Engineering from Tsinghua University and his Ph.D. in Electrical Engineering and Computer Sciences from the University of California, Berkeley. He is currently a Presidential Chair Professor in the School of Data Science at The Chinese University of Hong Kong, Shenzhen. He received the Eli Jury Award from UC Berkeley in 2007 and The Chinese University of Hong Kong Young Researcher Award in 2013. His publication honors include Best Paper Awards from IEEE ICME (2009), IEEE Transactions on Multimedia (2009), ACM Multimedia (2012), and ACM e-Energy (2023), as well as Nature Communications Editors' Highlights (2025). Coding primitives co-invented by Prof. Chen run in Microsoft Windows and Azure Cloud Storage, serving hundreds of millions of users. In energy and sustainability, carbon-minimizing schemes by Prof. Chen and his team delivered substantial fuel savings in heavy-duty truck road tests spanning tens of thousands of kilometers. The Nature Energy (2026) study by Prof. Chen and collaborators Prof. Liang and Prof. Keshav revealed hidden heatwave-induced capacity bottlenecks in electricity grids. His recent research interests include machine learning for optimization and power system operation, online algorithms, intelligent transportation, and delay-critical networking. He is a Fellow of the IEEE.</p>
     </details>
   </div>
 </div>
