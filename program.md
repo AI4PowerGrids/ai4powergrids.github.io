@@ -11,6 +11,8 @@ All times are local to Sydney (AEDT).
 
 *NeurIPS will provide coffee, tea, and snacks from 09:00 – 09:30 and 15:00 – 15:30.*
 
+*New to power systems? Read our [quick primer](primer.md) before the talks.*
+
 | Time | Session |
 |---|---|
 | 08:15 – 08:30 | Opening remarks: **Andrea Britto Mattos Lima** |

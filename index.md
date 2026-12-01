@@ -12,6 +12,7 @@ title: Home
   <p><strong>Date:</strong> Saturday, December 12, 2026, 8:15 AM &ndash; 4:45 PM AEDT</p>
   <p><strong>Location:</strong> Room MR C2.5 &amp; C2.6, Sydney</p>
   <p><a href="{{ '/program' | relative_url }}">View the full program &rarr;</a></p>
+  <p>New to power systems? <a href="{{ '/primer' | relative_url }}">Read our quick primer &rarr;</a></p>
 </aside>
 
 The power grid is one of the most consequential open problems in applied machine learning – hard physics constraints, real-time closed-loop operation, structural non-stationarity, and societal-scale consequence – yet it attracts a fraction of the methodological attention given to vision, language, or biology. This workshop brings power systems to the ML community as a first-class methodological challenge and focuses on the central bottleneck: **how to evaluate learning-based methods under realistic and evolving operating conditions.**
