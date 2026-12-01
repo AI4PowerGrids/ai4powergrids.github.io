@@ -34,12 +34,17 @@ This workshop exists to bring power systems to the ML community as a first-class
 
 | Term | Meaning |
 |---|---|
-| OPF | Optimal Power Flow |
-| AC-OPF / DC-OPF | OPF solved under the full AC equations, or the simplified DC approximation |
-| SCOPF | Security-Constrained OPF (stays feasible even if equipment fails) |
-| N-1 | The standard rule that the grid must survive any single equipment failure |
-| DER | Distributed Energy Resources (rooftop solar, batteries, EVs) |
-| LV / MV / HV | Low / Medium / High Voltage |
-| GNN | Graph Neural Network, commonly used since grids are naturally graphs |
+| power flow (PF) | The problem of determining the steady-state voltages, currents, and power flows throughout an electrical network, given specified operating conditions. |
+| optimal power flow (OPF) | An optimization problem that determines how to operate the grid (e.g., how much electricity each generator should produce) to minimize an objective, typically generation cost, while satisfying physical laws and equipment limits. It is called _optimal_ power flow because, rather than simply computing the electrical state of the grid, it seeks the best feasible operating point. |
+| AC / DC power flow (AC-PF / DC-PF) | AC-PF models the steady-state physics of an AC electrical network, including voltage magnitudes, phase angles, active power, and reactive power. DC-PF is a simplified, linear approximation of these equations. Despite its name, DC-PF generally models an AC grid, not a physical DC electrical network. |
+| AC-OPF / DC-OPF | OPF formulated using the AC power flow equations or their DC approximation, respectively. AC-OPF is generally a nonlinear, nonconvex optimization problem, whereas standard DC-OPF formulations are typically linear or convex quadratic optimization problems. |
+| security-constrained optimal power flow (SCOPF) | An extension of OPF that accounts for potential equipment outages. It seeks an operating point from which the grid can continue to operate within acceptable limits following specified failures, potentially with corrective actions. Security here refers to the grid's ability to withstand disturbances, not cybersecurity. |
+| contingency | A hypothetical adverse event, such as the unexpected loss of a transmission line, transformer, or generator. It is called a contingency because operators must prepare for the possibility that it occurs, even if it never actually happens. |
+| contingency analysis | Evaluating how the grid would respond to a set of hypothetical equipment outages or other disturbances, identifying cases that could result in overloaded equipment, unacceptable voltages, or other operational problems. |
+| N-1 or N-k | A reliability criterion requiring the grid to withstand specified single-component outages while satisfying applicable performance requirements. The name comes from considering a system with N components and asking whether it can continue operating acceptably when one (or _k_) is removed, leaving N-1 (or N-k) components. |
+| distributed energy resources (DERs) | Energy resources connected to the distribution system or located behind a customer's electricity meter, such as rooftop solar, batteries, controllable loads, or managed EV charging. These resources are called _distributed_ because they are geographically dispersed throughout the grid, in contrast to large, centralized power plants. |
+| low / medium / high / extra-high voltage (LV / MV / HV / EHV) | Categories describing the nominal operating voltage of electrical networks. Representative U.S. voltage levels are LV (120, 240, 480 V), MV (4.16, 12.47, 13.8, 34.5 kV), HV (115, 138, 230 kV), and EHV (345, 500, 765 kV). Higher voltages allow electricity to be transported over longer distances with lower resistive losses, while lower voltages are more practical for local distribution and end-user consumption. Exact voltage classifications vary by context, country, and technical standard. |
+| locational marginal price (LMP) | The marginal cost of supplying one additional unit of electricity at a particular location in the grid. It is _locational_ because transmission congestion and electrical losses can make electricity more expensive to supply at some locations than others, and _marginal_ because it concerns the cost of an incremental increase in demand rather than the average cost of production. In optimization terms, LMPs are associated with the dual variables of nodal power balance constraints. |
+| graph neural network (GNN) | A neural network architecture designed to process graph-structured data, often by exchanging information between neighboring nodes. GNNs are particularly natural for power systems because electrical networks consist of buses connected by branches, and their physical equations depend on these network connections. |
 
 Curious about a specific talk? Check the [full program](program.md) for abstracts from each speaker.
