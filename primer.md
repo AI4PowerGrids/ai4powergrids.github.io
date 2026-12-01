@@ -15,7 +15,7 @@ This workshop exists to bring power systems to the ML community as a first-class
 
 ## What operators actually optimize
 
-- **Optimal Power Flow (OPF)** – the core optimization problem in power systems: decide how much power each generator should produce to meet demand at the lowest cost, without violating physical and equipment limits. It's the main target of most "ML for power grids" work you'll see today.
+- **Optimal Power Flow (OPF)** – the core optimization problem in power systems: decide how much power each generator should produce to meet demand at the lowest cost, without violating physical and equipment limits. It's the main target of most "ML for power grids" work you'll see at the workshop.
 - **Feasibility** – in most ML domains, a "pretty good" prediction is fine. In power systems, a solution that's 99% feasible can still cause real damage or a blackout. Feasibility means a solution fully respects physical laws and equipment limits, not just scores well on average error.
 - **Contingency analysis & SCOPF** – grids must stay stable even if a line or generator suddenly fails. Contingency analysis checks "what happens if X breaks?" ahead of time; security-constrained OPF (SCOPF) finds operating points that remain feasible even under such failures.
 - **Unit commitment** – deciding which generators to turn on or off (and when) over a longer time horizon, before deciding exactly how much each should produce.

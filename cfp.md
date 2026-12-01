@@ -86,13 +86,13 @@ Reviewers score on standard NeurIPS criteria (novelty, technical quality, clarit
 
 ## Presentation
 
-Contributed talks (15 min), lightning talks (5 min), and a poster session with all accepted papers.
+Contributed talks (15 min) and a poster session with all accepted papers.
 
 **Location.** AI4PowerGrids takes place **in Sydney**. NeurIPS workshops are in-person events at their assigned location; there is no option to present at the Atlanta or Paris satellite locations instead.
 
 **Presentation policies.**
 - A co-author may present in place of the lead author.
-- Remote presentation is **not** available for contributed and lightning talks.
+- Remote presentation is **not** available for contributed talks, except where the organizers grant an exception for a documented emergency, following NeurIPS guidance.
 - At least one author or designated presenter should attend the workshop to present an accepted poster. In exceptional cases, the organizers may permit another knowledgeable attendee to present the poster on the authors' behalf. Merely displaying an unattended poster does not constitute presentation.
 
 ## Conflicts of interest
