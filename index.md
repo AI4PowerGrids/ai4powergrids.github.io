@@ -9,7 +9,7 @@ title: Home
 
 <aside class="info-callout" aria-labelledby="attending-heading">
   <h2 id="attending-heading">Attending in person?</h2>
-  <p><strong>Date:</strong> Saturday, December 12, 2026, 8:00 AM &ndash; 5:00 PM AEDT</p>
+  <p><strong>Date:</strong> Saturday, December 12, 2026, 8:15 AM &ndash; 4:45 PM AEDT</p>
   <p><strong>Location:</strong> Room MR C2.5 &amp; C2.6, Sydney</p>
   <p><a href="{{ '/program' | relative_url }}">View the full program &rarr;</a></p>
 </aside>
