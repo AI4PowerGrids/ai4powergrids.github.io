@@ -541,7 +541,8 @@ li { margin: 0.4em 0; }
   margin: -0.75rem 0 2rem;
 }
 
-.lunch-sponsor {
+.lunch-sponsor,
+.info-callout {
   margin: 2rem 0;
   padding: 1.25rem;
   background: var(--bg-elev);
@@ -550,16 +551,19 @@ li { margin: 0.4em 0; }
   border-radius: 8px;
 }
 
-.lunch-sponsor h2 {
+.lunch-sponsor h2,
+.info-callout h2 {
   margin-top: 0;
   font-size: 1.2rem;
 }
 
-.lunch-sponsor p {
+.lunch-sponsor p,
+.info-callout p {
   font-size: 0.9rem;
 }
 
-.lunch-sponsor p:last-child {
+.lunch-sponsor p:last-child,
+.info-callout p:last-child {
   margin-bottom: 0;
 }
 

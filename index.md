@@ -7,6 +7,13 @@ title: Home
 
 > *What would it take for AI models to enter a power grid control room? A workshop on benchmarks, model training, and real-world considerations.*
 
+<aside class="info-callout" aria-labelledby="attending-heading">
+  <h2 id="attending-heading">Attending in person?</h2>
+  <p><strong>Date:</strong> Saturday, December 12, 2026, 8:00 AM &ndash; 5:00 PM AEDT</p>
+  <p><strong>Location:</strong> Room MR C2.5 &amp; C2.6, Sydney</p>
+  <p><a href="{{ '/program' | relative_url }}">View the full program &rarr;</a></p>
+</aside>
+
 The power grid is one of the most consequential open problems in applied machine learning – hard physics constraints, real-time closed-loop operation, structural non-stationarity, and societal-scale consequence – yet it attracts a fraction of the methodological attention given to vision, language, or biology. This workshop brings power systems to the ML community as a first-class methodological challenge and focuses on the central bottleneck: **how to evaluate learning-based methods under realistic and evolving operating conditions.**
 
 ## Key dates (AoE)

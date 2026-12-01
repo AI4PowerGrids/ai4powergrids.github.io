@@ -37,17 +37,17 @@
       </ul>
     </nav>
     <div class="hero__content">
-      <p class="hero__eyebrow">NeurIPS 2026 Workshop &middot; Sydney &middot; Saturday, December 12, 2026</p>
+      <p class="hero__eyebrow">NeurIPS 2026 Workshop &middot; Sydney &middot; Saturday, December 12, 2026 &middot; Room MR C2.5 &amp; C2.6</p>
       <h1 class="hero__title">AI Foundations for Power Grids</h1>
       <p class="hero__subtitle">From models to deployment at scale.</p>
       <div class="hero__cta">
-        <div class="countdown" data-deadline="2026-09-01T00:00:00-12:00">
-          <span class="countdown__label">Submission in</span>
+        <div class="countdown" data-deadline="2026-12-12T08:00:00+11:00" data-closed-label="Happening now!">
+          <span class="countdown__label">Workshop in</span>
           <span class="countdown__value" data-days>&ndash;</span>
           <span class="countdown__unit">days</span>
         </div>
+        <a class="btn btn--primary" href="/program">Program</a>
         <a class="btn btn--ghost" href="/accepted-papers">Accepted Papers</a>
-        <a class="btn btn--primary" href="https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/AI4PowerGrids">View on OpenReview</a>
       </div>
     </div>
   </header>
@@ -58,6 +58,13 @@
 <blockquote>
   <p><em>What would it take for AI models to enter a power grid control room? A workshop on benchmarks, model training, and real-world considerations.</em></p>
 </blockquote>
+
+<aside class="info-callout" aria-labelledby="attending-heading">
+  <h2 id="attending-heading">Attending in person?</h2>
+  <p><strong>Date:</strong> Saturday, December 12, 2026, 8:00 AM &ndash; 5:00 PM AEDT</p>
+  <p><strong>Location:</strong> Room MR C2.5 &amp; C2.6, Sydney</p>
+  <p><a href="/program">View the full program &rarr;</a></p>
+</aside>
 
 <p>The power grid is one of the most consequential open problems in applied machine learning – hard physics constraints, real-time closed-loop operation, structural non-stationarity, and societal-scale consequence – yet it attracts a fraction of the methodological attention given to vision, language, or biology. This workshop brings power systems to the ML community as a first-class methodological challenge and focuses on the central bottleneck: <strong>how to evaluate learning-based methods under realistic and evolving operating conditions.</strong></p>
 
@@ -135,7 +142,11 @@
       var unitEl = el.querySelector('.countdown__unit');
       function tick () {
         var diff = deadline - Date.now();
-        if (diff <= 0) { el.innerHTML = '<span class="countdown__label">Submissions closed</span>'; return; }
+        if (diff <= 0) {
+          var closedLabel = el.dataset.closedLabel || 'Submissions closed';
+          el.innerHTML = '<span class="countdown__label">' + closedLabel + '</span>';
+          return;
+        }
         var days = Math.ceil(diff / (1000 * 60 * 60 * 24));
         daysEl.textContent = days;
         if (unitEl) unitEl.textContent = days === 1 ? 'day' : 'days';
