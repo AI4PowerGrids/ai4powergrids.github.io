@@ -20,6 +20,10 @@ This workshop exists to bring power systems to the ML community as a first-class
 - **Contingency analysis & SCOPF** – grids must stay stable even if a line or generator suddenly fails. Contingency analysis checks "what happens if X breaks?" ahead of time; security-constrained OPF (SCOPF) finds operating points that remain feasible even under such failures.
 - **Unit commitment** – deciding which generators to turn on or off (and when) over a longer time horizon, before deciding exactly how much each should produce.
 
+## Markets and pricing
+
+- **Electricity markets** – in many regions, generators bid to supply power and prices are set by the market, swinging sharply within a single day based on supply and demand. Several talks and papers here focus on forecasting these prices and understanding market behavior, alongside the physical grid operation side.
+
 ## Why this is hard for ML
 
 - **Forecasting & uncertainty** – renewable generation and demand are uncertain and constantly shifting, so operators plan against forecasts, not certainties. Several talks here focus on making ML robust to forecast errors and changing conditions, not just accurate on average.

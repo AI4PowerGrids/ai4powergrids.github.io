@@ -20,7 +20,7 @@ All times are local to Sydney (AEDT).
 | 09:00 – 09:30 | Coffee break and poster setup |
 | 09:30 – 10:00 | Invited talk: **[Weiwei Yang](#weiwei-yang)**<br>*From GridSFM to Asemic: Foundation Models for Feasible Grid Decisions* |
 | 10:00 – 10:30 | Invited talk: **[Nando Ochoa](#nando-ochoa)**<br>*Learning Where No Electrical Model Exists: Voltage Calculations from Real Smart Meter Data* |
-| 10:30 – 10:45 | **Oral presentation:** [Learning Adaptive Topology-Aware Line Margins for AC Optimal Power Flow under Forecast Uncertainty and Distribution Shift](https://openreview.net/forum?id=ENjN72fQWM)<br>David Smith, Thomas Morstyn |
+| 10:30 – 10:45 | **Oral presentation:** [Learning Adaptive Topology-Aware Line Margins for AC Optimal Power Flow under Forecast Uncertainty and Distribution Shift](https://openreview.net/forum?id=ENjN72fQWM)<br>David J. K. Smith, Thomas Morstyn |
 | 10:45 – 11:30 | [Poster session](/accepted-papers#poster-presentations), *part 1* |
 | 11:30 – 12:00 | Invited talk: **[Hendrik Hamann](#hendrik-hamann)**<br>*Quo vadis - Grid Foundation Models* |
 | 12:00 – 13:00 | Networking lunch sponsored by **[Microsoft Research](#lunch-sponsor-heading)** + invited talk: **[Luis Piloto](#luis-piloto)**<br>*Accelerating Power System Optimization with Machine Learning* |
@@ -31,7 +31,7 @@ All times are local to Sydney (AEDT).
 | 15:00 – 15:30 | Coffee break and [poster session](/accepted-papers#poster-presentations), *part 2* |
 | 15:30 – 15:45 | **Oral presentation:** [Benchmarking CPU, GPU, and ML Power-Flow Solvers from 14 to 70,000 Buses](https://openreview.net/forum?id=X1s5liXmdi)<br>Benjamin Donnot, Sami Tazi, Eva Boguslawski, Noureddine Henka |
 | 15:45 – 16:15 | Invited talk: **[Bernardo Costa](#bernardo-costa)**<br>*Can we detect multistage strategies in the Energy market?* |
-| 16:15 – 16:30 | **Oral presentation:** [Toward Out-of-Distribution Generalization in Neural AC Power Flow](https://openreview.net/forum?id=vI2EDf8wqw)<br>Ojas Sanghi, Anvita Bhagavathula, Alvaro Carbonero, Priya L Donti |
+| 16:15 – 16:30 | **Oral presentation:** [Toward Out-of-Distribution Generalization in Neural AC Power Flow](https://openreview.net/forum?id=vI2EDf8wqw)<br>Ojas Sanghi, Anvita Bhagavathula, Alvaro Carbonero, Priya L. Donti |
 | 16:30 – 16:45 | Closing remarks and best-paper announcement: **Rabab Haider** |
 {: .schedule-table}
 
