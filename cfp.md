@@ -5,6 +5,11 @@ title: Call for Papers
 
 # Call for Papers
 
+<aside class="info-callout" aria-labelledby="submissions-closed-heading">
+  <h2 id="submissions-closed-heading">Submissions are closed</h2>
+  <p>This page is kept for reference. If you're attending the workshop, see the <a href="{{ '/program' | relative_url }}">Program</a> for the final schedule and speaker abstracts.</p>
+</aside>
+
 ## AI Foundations for Power Grids: From Models to Deployment at Scale
 ### A NeurIPS 2026 Workshop
 
