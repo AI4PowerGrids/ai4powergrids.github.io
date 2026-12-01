@@ -9,11 +9,7 @@ title: Program
 
 All times are local to Sydney (AEDT).
 
-*NeurIPS will provide coffee, tea, and snacks from 09:00 – 09:30 and 15:00 – 15:30.*
-
 *New to power systems? Read our [quick primer](primer.md) before the talks.*
-
-**Quick links:** [Panel](#panel) &middot; [Lunch](#lunch) &middot; [Invited speakers](#invited-speakers) &middot; [Invited panelists](#invited-panelists) &middot; [Lunch sponsor](#lunch-sponsor-heading)
 
 | Time | Session |
 |---|---|
@@ -25,8 +21,8 @@ All times are local to Sydney (AEDT).
 | 10:30 – 10:45 | **Oral presentation:** [Learning Adaptive Topology-Aware Line Margins for AC Optimal Power Flow under Forecast Uncertainty and Distribution Shift](https://openreview.net/forum?id=ENjN72fQWM)<br>David J. K. Smith, Thomas Morstyn |
 | 10:45 – 11:30 | [Poster session](/accepted-papers#poster-presentations), *part 1* |
 | 11:30 – 12:00 | Invited talk: **[Hendrik Hamann](#hendrik-hamann)**<br>*Quo vadis - Grid Foundation Models* |
-| 12:00 – 13:00 | <span id="lunch"></span>Networking lunch sponsored by **[Microsoft Research](#lunch-sponsor-heading)** + invited talk: **[Luis Piloto](#luis-piloto)**<br>*Accelerating Power System Optimization with Machine Learning* |
-| 13:00 – 13:45 | <span id="panel"></span>Panel: *What would it take for AI models to enter a power grid control room?*<br>Panelists: **[Arnaud Zinflou](#arnaud-zinflou)**, **[Priya Donti](#priya-donti)**, and **[James McNeill](#james-mcneill)**<br>Moderated by **Christopher Yeh** |
+| 12:00 – 13:00 | Networking lunch sponsored by **[Microsoft Research](#lunch-sponsor-heading)** + invited talk: **[Luis Piloto](#luis-piloto)**<br>*Accelerating Power System Optimization with Machine Learning* |
+| 13:00 – 13:45 | Panel: *What would it take for AI models to enter a power grid control room?*<br>Panelists: **[Arnaud Zinflou](#arnaud-zinflou)**, **[Priya Donti](#priya-donti)**, and **[James McNeill](#james-mcneill)**<br>Moderated by **Christopher Yeh** |
 | 13:45 – 14:00 | **Oral presentation (remote):** [FLARE: Physics-Grounded Evaluation of Language-Model Agents for Feeder Restoration with Degraded Observations](https://openreview.net/forum?id=MlSQ7ZNHOL)<br>BHVSP Subrahmanyam, Neeraj Choudhary |
 | 14:00 – 14:30 | Invited talk (remote): **[Pascal Van Hentenryck](#pascal-van-hentenryck)**<br>*Trustworthy AI for Power Systems Operations* |
 | 14:30 – 15:00 | Invited talk: **[Minghua Chen](#minghua-chen)**<br>*Learning to Solve Optimal Power Flow and Constrained Optimization: From DeepOPF to Provable Feasibility and Unique Solution Regions* |
@@ -37,7 +33,9 @@ All times are local to Sydney (AEDT).
 | 16:30 – 16:45 | Closing remarks and best-paper announcement: **Rabab Haider** |
 {: .schedule-table}
 
-<p class="schedule-note"><strong>Durations:</strong> invited talks 25 min + 5 min Q&amp;A &middot; orals 12 min + 3 min Q&amp;A (longer discussions during the poster sessions) &middot; panel 30 min + 15 min Q&amp;A</p>
+<p class="schedule-note"><strong>Durations:</strong> invited talks 25 min + 5 min Q&amp;A &middot; orals 12 min + 3 min Q&amp;A &middot; panel 30 min + 15 min Q&amp;A</p>
+
+<p class="schedule-note">NeurIPS will provide coffee, tea, and snacks from 09:00 – 09:30 and 15:00 – 15:30.</p>
 
 <p class="schedule-note">All accepted papers are on display during both poster sessions.</p>
 
