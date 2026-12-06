@@ -11,6 +11,8 @@ All times are local to Sydney (AEDT).
 
 *New to power systems? Read our [quick primer](primer.md) before the talks.*
 
+**Registration:** everyone attending must have a NeurIPS workshop/competition registration. Virtual speakers must have a virtual registration.
+
 | Time | Session |
 |---|---|
 | 08:15 – 08:30 | Opening remarks: **Andrea Britto Mattos Lima** |
