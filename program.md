@@ -7,11 +7,7 @@ title: Program
 
 **Workshop date:** Saturday, December 12, 2026. Room **MR C2.5 & C2.6**, Sydney.
 
-All times are local to Sydney (AEDT).
-
 *New to power systems? Read our [quick primer](primer.md) before the talks.*
-
-**Registration:** everyone attending in person must have a NeurIPS workshop/competition registration. The workshop is livestreamed and can be followed remotely with a NeurIPS virtual registration. Virtual speakers must also have a virtual registration.
 
 | Time | Session |
 |---|---|
@@ -34,6 +30,10 @@ All times are local to Sydney (AEDT).
 | 16:15 – 16:30 | **Oral presentation:** [Toward Out-of-Distribution Generalization in Neural AC Power Flow](https://openreview.net/forum?id=vI2EDf8wqw)<br>Ojas Sanghi, Anvita Bhagavathula, Alvaro Carbonero, Priya L. Donti |
 | 16:30 – 16:45 | Closing remarks and best-paper announcement: **Rabab Haider** |
 {: .schedule-table}
+
+All times are local to Sydney (AEDT).
+
+**Registration:** everyone attending in person must have a NeurIPS workshop/competition registration. The workshop is livestreamed and can be followed remotely with a NeurIPS virtual registration. Virtual speakers must also have a virtual registration.
 
 <p class="schedule-note"><strong>Durations:</strong> invited talks 25 min + 5 min Q&amp;A &middot; orals 12 min + 3 min Q&amp;A &middot; panel 30 min + 15 min Q&amp;A</p>
 
