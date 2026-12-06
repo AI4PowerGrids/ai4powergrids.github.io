@@ -11,7 +11,7 @@ All times are local to Sydney (AEDT).
 
 *New to power systems? Read our [quick primer](primer.md) before the talks.*
 
-**Registration:** everyone attending must have a NeurIPS workshop/competition registration. Virtual speakers must have a virtual registration.
+**Registration:** everyone attending in person must have a NeurIPS workshop/competition registration. The workshop is livestreamed and can be followed remotely with a NeurIPS virtual registration. Virtual speakers must also have a virtual registration.
 
 | Time | Session |
 |---|---|
