@@ -7,7 +7,9 @@ title: Program
 
 **Workshop date:** Saturday, December 12, 2026. Room **MR C2.5 & C2.6**, Sydney.
 
-*New to power systems? Read our [quick primer](primer.md) before the talks.*
+*The workshop has concluded. The final program, talk abstracts, and speaker biographies are preserved below.*
+
+*New to power systems? Read our [quick primer](primer.md).*
 
 | Time | Session |
 |---|---|
@@ -33,13 +35,13 @@ title: Program
 
 All times are local to Sydney (AEDT).
 
-**Registration:** everyone attending in person must have a NeurIPS workshop/competition registration. The workshop is livestreamed and can be followed remotely with a NeurIPS virtual registration. Virtual speakers must also have a virtual registration.
+**Registration (archived):** in-person attendance required a NeurIPS workshop/competition registration. Remote attendance and virtual speakers required a NeurIPS virtual registration.
 
 <p class="schedule-note"><strong>Durations:</strong> invited talks 25 min + 5 min Q&amp;A &middot; orals 12 min + 3 min Q&amp;A &middot; panel 30 min + 15 min Q&amp;A</p>
 
-<p class="schedule-note">NeurIPS will provide coffee, tea, and snacks from 09:00 – 09:30 and 15:00 – 15:30.</p>
+<p class="schedule-note">NeurIPS coffee, tea, and snack breaks: 09:00 – 09:30 and 15:00 – 15:30.</p>
 
-<p class="schedule-note">All accepted papers are on display during both poster sessions.</p>
+<p class="schedule-note">All accepted papers were included in both poster sessions.</p>
 
 ## Invited speakers
 

@@ -35,6 +35,7 @@
         <li><a href="{{ '/cfp' | relative_url }}">Call for Papers</a></li>
         <li><a href="{{ '/accepted-papers' | relative_url }}">Accepted Papers</a></li>
         <li><a href="{{ '/program' | relative_url }}">Program</a></li>
+        <li><a href="{{ '/photos' | relative_url }}">Photos</a></li>
         <li><a href="{{ '/primer' | relative_url }}">Primer</a></li>
         <li><a href="{{ '/organizers' | relative_url }}">Organizers</a></li>
       </ul>
@@ -44,11 +45,7 @@
       <h1 class="hero__title">AI Foundations for Power Grids</h1>
       <p class="hero__subtitle">From models to deployment at scale.</p>
       <div class="hero__cta">
-        <div class="countdown" data-deadline="2026-12-12T08:15:00+11:00" data-closed-label="Happening now!">
-          <span class="countdown__label">Workshop in</span>
-          <span class="countdown__value" data-days>&ndash;</span>
-          <span class="countdown__unit">days</span>
-        </div>
+        <span class="workshop-status">Workshop concluded</span>
         <a class="btn btn--primary" href="{{ '/program' | relative_url }}">Program</a>
         <a class="btn btn--ghost" href="{{ '/accepted-papers' | relative_url }}">Accepted Papers</a>
       </div>
@@ -94,27 +91,5 @@
     })();
   </script>
 
-  <script>
-    (function () {
-      var el = document.querySelector('.countdown');
-      if (!el) return;
-      var deadline = new Date(el.dataset.deadline).getTime();
-      var daysEl = el.querySelector('[data-days]');
-      var unitEl = el.querySelector('.countdown__unit');
-      function tick () {
-        var diff = deadline - Date.now();
-        if (diff <= 0) {
-          var closedLabel = el.dataset.closedLabel || 'Submissions closed';
-          el.innerHTML = '<span class="countdown__label">' + closedLabel + '</span>';
-          return;
-        }
-        var days = Math.ceil(diff / (1000 * 60 * 60 * 24));
-        daysEl.textContent = days;
-        if (unitEl) unitEl.textContent = days === 1 ? 'day' : 'days';
-      }
-      tick();
-      setInterval(tick, 60 * 60 * 1000);
-    })();
-  </script>
 </body>
 </html>

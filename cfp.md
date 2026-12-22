@@ -6,8 +6,8 @@ title: Call for Papers
 # Call for Papers
 
 <aside class="info-callout" aria-labelledby="submissions-closed-heading">
-  <h2 id="submissions-closed-heading">Submissions are closed</h2>
-  <p>This page is kept for reference. If you're attending the workshop, see the <a href="{{ '/program' | relative_url }}">Program</a> for the final schedule and speaker abstracts.</p>
+  <h2 id="submissions-closed-heading">Call for Papers (archived)</h2>
+  <p>The workshop has concluded. This page is kept for reference. Explore the <a href="{{ '/program' | relative_url }}">final program and speaker abstracts</a>, <a href="{{ '/accepted-papers' | relative_url }}">accepted papers</a>, and <a href="{{ '/photos' | relative_url }}">workshop photos</a>.</p>
 </aside>
 
 ## AI Foundations for Power Grids: From Models to Deployment at Scale

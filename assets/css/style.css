@@ -110,6 +110,7 @@ hr {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 1.5rem;
   max-width: var(--max-wide);
   width: 100%;
   margin: 0 auto;
@@ -135,12 +136,15 @@ hr {
   margin: 0;
   padding: 0;
   display: flex;
-  gap: 1.8rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.65rem 1.2rem;
 }
 .nav__links a {
   color: var(--text);
   font-size: 0.95rem;
   border-bottom: none;
+  white-space: nowrap;
 }
 .nav__links a:hover { color: var(--accent); }
 
@@ -403,35 +407,18 @@ li { margin: 0.4em 0; }
   }
 }
 
-/* ---------- Countdown ---------- */
-.countdown {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.55rem;
+/* ---------- Workshop status ---------- */
+.workshop-status {
+  display: inline-block;
+  align-self: center;
   padding: 0.6rem 1rem;
   border: 1px solid var(--accent);
-  border-radius: 999px;
+  border-radius: 8px;
   background: rgba(94, 200, 255, 0.06);
-  align-self: center;
-}
-.countdown__label {
-  color: var(--text-muted);
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  font-weight: 500;
-}
-.countdown__value {
-  color: var(--accent);
-  font-weight: 700;
-  font-size: 1.4rem;
-  line-height: 1;
-}
-.countdown__unit {
   color: var(--accent);
   font-size: 0.85rem;
   font-weight: 500;
-  letter-spacing: 0.02em;
+  white-space: nowrap;
 }
 
 /* ---------- Institution badges ---------- */
@@ -529,6 +516,164 @@ li { margin: 0.4em 0; }
   margin: 0;
   font-size: 0.85rem;
   color: var(--text-muted);
+}
+.award-label {
+  margin: 0 0 0.5rem;
+  color: var(--accent-warm);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ---------- Workshop photos ---------- */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+.photo-grid figure {
+  margin: 0;
+}
+.photo-grid .photo-featured {
+  grid-column: 1 / -1;
+}
+.photo-preview {
+  margin: 2rem 0;
+}
+.photo-grid figure > a,
+.photo-preview > a {
+  display: block;
+  border: none;
+  border-radius: 8px;
+}
+.photo-grid a:focus-visible,
+.photo-preview a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.photo-grid img,
+.photo-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+}
+.photo-grid .photo-portrait img {
+  max-height: 28rem;
+  object-fit: contain;
+}
+.photo-grid figcaption,
+.photo-preview figcaption {
+  margin-top: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+html.gallery-open {
+  overflow: hidden;
+}
+.gallery-viewer {
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 1rem;
+  border: none;
+  background: var(--bg);
+  color: var(--text);
+}
+.gallery-viewer[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 0.75rem;
+}
+.gallery-viewer::backdrop {
+  background: rgba(0, 0, 0, 0.9);
+}
+.gallery-viewer__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.gallery-viewer__position,
+.gallery-viewer__footer p {
+  margin: 0;
+}
+.gallery-viewer__position,
+#gallery-help {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+.gallery-viewer button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 6px;
+  background: var(--bg-elev);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+.gallery-viewer button:hover {
+  border-color: var(--accent);
+}
+.gallery-viewer button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.gallery-viewer__stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  overflow: hidden;
+}
+.gallery-viewer__image {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+.gallery-viewer__loading,
+.gallery-viewer__error {
+  grid-area: 1 / 1;
+  margin: 0 3.5rem;
+  text-align: center;
+}
+.gallery-viewer__error {
+  color: var(--accent-warm);
+}
+.gallery-viewer .gallery-viewer__previous,
+.gallery-viewer .gallery-viewer__next {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  width: 44px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  transform: translateY(-50%);
+}
+.gallery-viewer__previous {
+  left: 0.25rem;
+}
+.gallery-viewer__next {
+  right: 0.25rem;
+}
+.gallery-viewer__caption {
+  font-size: 0.95rem;
 }
 
 .schedule-table th:first-child,

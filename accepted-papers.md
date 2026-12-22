@@ -9,7 +9,7 @@ The following papers were accepted to the AI4PowerGrids workshop at NeurIPS 2026
 
 ## Oral presentations
 
-*Papers selected for oral presentation are also presented during the poster sessions.*
+*Papers selected for oral presentation were also presented during the poster sessions.*
 
 <div class="paper-list">
 <div class="paper-card">
@@ -21,10 +21,12 @@ The following papers were accepted to the AI4PowerGrids workshop at NeurIPS 2026
   <p class="paper-authors">BHVSP Subrahmanyam, Neeraj Choudhary</p>
 </div>
 <div class="paper-card">
+  <p class="award-label">Best Paper Award</p>
   <p class="paper-title"><a href="https://openreview.net/forum?id=vI2EDf8wqw">Toward Out-of-Distribution Generalization in Neural AC Power Flow</a></p>
   <p class="paper-authors">Ojas Sanghi, Anvita Bhagavathula, Alvaro Carbonero, Priya L. Donti</p>
 </div>
 <div class="paper-card">
+  <p class="award-label">Best Paper Award</p>
   <p class="paper-title"><a href="https://openreview.net/forum?id=X1s5liXmdi">Benchmarking CPU, GPU, and ML Power-Flow Solvers from 14 to 70,000 Buses</a></p>
   <p class="paper-authors">Benjamin Donnot, Sami Tazi, Eva Boguslawski, Noureddine Henka</p>
 </div>
